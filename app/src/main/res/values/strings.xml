@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">UVR Mobile</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_mixer">Mixer</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_engines">Engines</string>
+
+    <!-- Studio -->
+    <string name="studio_title">UVR5 Studio</string>
+    <string name="studio_subtitle">On-device spectral stem separation</string>
+    <string name="studio_engine_badge">ON-DEVICE DSP</string>
+    <string name="studio_pick_audio">Select Audio File</string>
+    <string name="studio_pick_hint">WAV, MP3, M4A, FLAC, OGG, AAC</string>
+    <string name="studio_test_mix">Synthesize Test Mix</string>
+    <string name="studio_change_file">Replace</string>
+    <string name="studio_add_batch">Queue File</string>
+    <string name="studio_section_method">Separation Method</string>
+    <string name="studio_section_params">Engine Parameters</string>
+    <string name="studio_start_button">Start Separation</string>
+    <string name="studio_cancel_button">Cancel</string>
+    <string name="studio_open_mixer">Open in Mixer</string>
+    <string name="studio_processing_complete">Separation Complete</string>
+    <string name="studio_queue_label">Batch Queue (%1$d)</string>
+
+    <!-- Parameters -->
+    <string name="param_profile">Model Profile</string>
+    <string name="param_fft_size">FFT Window</string>
+    <string name="param_overlap">Overlap</string>
+    <string name="param_aggressiveness">Aggressiveness</string>
+    <string name="param_post_filter">Spectral Post-Filter</string>
+    <string name="param_post_filter_desc">Cuts sub-rumble &amp; high hiss artifacts</string>
+    <string name="param_invert_stem">Invert Primary Stem</string>
+    <string name="param_invert_stem_desc">Phase-subtract residual for tight backing</string>
+    <string name="param_normalize">Peak Normalize (-1 dB)</string>
+    <string name="param_normalize_desc">Prevents clipping across exported stems</string>
+    <string name="param_output_format">Output Format</string>
+
+    <!-- Mixer -->
+    <string name="mixer_title">Stem Mixer</string>
+    <string name="mixer_empty_title">No Stems Loaded</string>
+    <string name="mixer_empty_desc">Separate an audio track in Studio or open a saved session from your Library.</string>
+    <string name="mixer_go_studio">Go to Studio</string>
+    <string name="mixer_ab_original">Original</string>
+    <string name="mixer_ab_stems">Stems</string>
+    <string name="mixer_mute">M</string>
+    <string name="mixer_solo">S</string>
+    <string name="mixer_export">Save</string>
+    <string name="mixer_share">Share</string>
+    <string name="mixer_reset_mix">Reset</string>
+    <string name="mixer_cd_play">Play stems</string>
+    <string name="mixer_cd_pause">Pause playback</string>
+    <string name="mixer_cd_rewind">Skip back 5 seconds</string>
+    <string name="mixer_cd_forward">Skip forward 5 seconds</string>
+    <string name="mixer_cd_loop">Toggle loop</string>
+
+    <!-- Library -->
+    <string name="library_title">Stem Library</string>
+    <string name="library_search_hint">Search separated tracks…</string>
+    <string name="library_empty_title">Library is Empty</string>
+    <string name="library_empty_desc">Separated vocal, instrumental, and multi-stem projects will appear here for playback and export.</string>
+    <string name="library_filter_all">All</string>
+    <string name="library_filter_2stem">2-Stem</string>
+    <string name="library_filter_4stem">4-Stem</string>
+    <string name="library_filter_dereverb">De-Reverb</string>
+    <string name="library_delete_confirm_title">Delete Session?</string>
+    <string name="library_delete_confirm_body">This removes \"%1$s\" and its exported WAV stem files from local storage.</string>
+    <string name="library_action_delete">Delete</string>
+    <string name="library_action_cancel">Cancel</string>
+    <string name="library_action_open">Mix</string>
+
+    <!-- Engines / Settings -->
+    <string name="engines_title">Engines &amp; Settings</string>
+    <string name="engines_subtitle">Architecture profiles &amp; local defaults</string>
+    <string name="engines_catalog_header">Built-In Separation Engines</string>
+    <string name="engines_notice_title">About On-Device Processing</string>
+    <string name="engines_notice_body">All separation runs 100% offline inside Android using native MediaCodec decoding and Radix-2 STFT spectral DSP algorithms. No audio ever leaves your device, and zero storage permissions are required. Unlike desktop UVR5 (which relies on multi-gigabyte PyTorch/ONNX neural checkpoints), these profiles trade deep neural dereverbing for fast, private mobile performance.</string>
+    <string name="engines_prefs_header">Studio Defaults</string>
+    <string name="engines_storage_header">Local Cache</string>
+    <string name="engines_clear_cache">Clear Cached Stems</string>
+    <string name="engines_clear_confirm_title">Clear All Cached Stems?</string>
+    <string name="engines_clear_confirm_body">This will delete all saved separation sessions and free %1$s of local app storage.</string>
+    <string name="engines_pref_auto_open">Auto-Open Mixer</string>
+    <string name="engines_pref_auto_open_desc">Jump to stem player when processing finishes</string>
+    <string name="engines_pref_default_norm">Normalize by Default</string>
+    <string name="engines_pref_default_norm_desc">Apply -1 dB peak normalization to new jobs</string>
+    <string name="engines_pref_default_fft">Default FFT Window</string>
+    <string name="engines_pref_default_format">Default Export Format</string>
+</resources>
